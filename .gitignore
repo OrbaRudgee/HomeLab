@@ -1,0 +1,10 @@
+﻿# Never upload installers or virtual disks
+*.iso
+*.bz2
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
+
+# Private rough notes
+notes.md
